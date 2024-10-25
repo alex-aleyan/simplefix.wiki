@@ -3,5 +3,5 @@
 - https://github.com/da4089/simplefix
 
 ### Installation Steps:
-- git clone git://github.com/da4089/simplefix.git
-- python setup.py install
+- ```git clone git://github.com/da4089/simplefix.git```
+- ```python setup.py install```
